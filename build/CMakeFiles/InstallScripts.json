@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/storage/emulated/0/Termux/bgserver/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

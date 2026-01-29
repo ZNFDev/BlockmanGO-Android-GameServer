@@ -1,0 +1,34 @@
+CMakeFiles/bgserver.dir/RakNet/Source/LocklessTypes.cpp.o: \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/LocklessTypes.cpp \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/LocklessTypes.h \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/Export.h \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/RakNetDefines.h \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/RakNetDefinesOverrides.h \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/NativeTypes.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/stdint.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/stdint.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/sys/cdefs.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/android/versioning.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/android/api-level.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/bits/get_device_api_level_inlines.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/android/ndk-version.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/bits/wchar_limits.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/stddef.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__config \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__config_site \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__configuration/abi.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__configuration/compiler.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__configuration/platform.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/features.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__configuration/availability.h \
+  /data/data/com.termux/files/usr/bin/../../usr/include/c++/v1/__configuration/language.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/stddef.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_header_macro.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_ptrdiff_t.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_size_t.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_wchar_t.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_null.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_nullptr_t.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_max_align_t.h \
+  /data/data/com.termux/files/usr/lib/clang/21/include/__stddef_offsetof.h \
+  /storage/emulated/0/Termux/bgserver/RakNet/Source/WindowsIncludes.h
